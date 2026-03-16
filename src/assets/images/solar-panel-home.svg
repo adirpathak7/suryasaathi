@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" fill="none">
+  <rect width="1000" height="700" fill="#fff7ed"/>
+  <rect x="150" y="290" width="700" height="320" rx="22" fill="#1f2937"/>
+  <path d="M120 320L500 170L880 320" stroke="#16a34a" stroke-width="12" stroke-linecap="round"/>
+  <rect x="205" y="340" width="180" height="95" rx="10" fill="#334155"/>
+  <rect x="410" y="340" width="180" height="95" rx="10" fill="#334155"/>
+  <rect x="615" y="340" width="180" height="95" rx="10" fill="#334155"/>
+  <rect x="205" y="465" width="180" height="95" rx="10" fill="#334155"/>
+  <rect x="410" y="465" width="180" height="95" rx="10" fill="#334155"/>
+  <rect x="615" y="465" width="180" height="95" rx="10" fill="#334155"/>
+  <circle cx="830" cy="110" r="58" fill="#facc15"/>
+  <text x="95" y="100" font-size="34" font-family="Arial, sans-serif" fill="#1f2937">solar-panel-home.jpg</text>
+</svg>

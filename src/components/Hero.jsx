@@ -58,7 +58,7 @@ function Hero() {
             aria-hidden="true"
           />
           <img
-            src={heroImage}
+            src="https://res.cloudinary.com/druzdz5zn/image/upload/v1773679321/heroImg_tzl87r.png"
             alt="Solar panels installed on a rooftop under sunlight"
             className="w-full rounded-3xl border border-slate-200 bg-white p-3 shadow-solar"
           />

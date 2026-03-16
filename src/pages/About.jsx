@@ -44,7 +44,7 @@ function About() {
           <div className="mt-5 flex flex-col gap-5 sm:flex-row sm:items-center">
             {/* Founder Image */}
             <img
-              src={RahulPal}
+              src="https://res.cloudinary.com/druzdz5zn/image/upload/v1773679162/founder-rahul-pal_jpmmvu.png"
               alt="Rahul Pal - Founder of SuryaSaathi"
               className="h-32 w-32 rounded-xl object-cover shadow-md"
             />
